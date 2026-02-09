@@ -1,0 +1,2 @@
+# GolangPractice
+Mediasoft Golang practice
